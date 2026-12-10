@@ -1,5 +1,7 @@
 # NBA Game Outcome Prediction System
 
+By [Jack Tomlinson](https://jacktomlinson.me)
+
 ## Abstract
 
 This repository presents a comprehensive machine learning framework for predicting National Basketball Association (NBA) game outcomes. The system employs advanced ensemble methods, including Random Forest and XGBoost classifiers, to achieve predictive accuracy through extensive feature engineering and hyperparameter optimization. The final model demonstrates competitive performance with precision scores exceeding 80% on test datasets spanning multiple NBA seasons (2009-2025).
